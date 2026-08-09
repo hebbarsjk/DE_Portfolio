@@ -417,9 +417,9 @@ p {
 
 .cert-list li {
   display: grid;
-  grid-template-columns: auto 1fr;
+  grid-template-columns: 4.5rem 1fr;
   gap: 1.25rem;
-  align-items: start;
+  align-items: center;
   padding: 1.15rem 0;
   border-top: 1px solid var(--line);
 }
@@ -428,14 +428,20 @@ p {
   border-bottom: 1px solid var(--line);
 }
 
+.cert-badge {
+  width: 4.5rem;
+  height: 4.5rem;
+  object-fit: contain;
+}
+
 .cert-code {
+  display: inline-block;
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: 0.95rem;
-  letter-spacing: 0.04em;
+  font-size: 0.82rem;
+  letter-spacing: 0.06em;
   color: var(--teal);
-  min-width: 4.5rem;
-  padding-top: 0.15rem;
+  margin-bottom: 0.35rem;
 }
 
 .cert-list h3 {
